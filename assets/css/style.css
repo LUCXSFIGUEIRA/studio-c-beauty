@@ -367,6 +367,23 @@ p { margin: 0; }
 .price .btn { align-self: flex-start; }
 .price--alt { background: radial-gradient(500px circle at var(--mx) var(--my), rgba(230,203,189,.10), transparent 60%), transparent; }
 
+.brows {
+  max-width: 1040px; margin: 24px auto 0; padding: clamp(32px, 4vw, 56px);
+  border: 1px solid var(--line-light); border-radius: 28px; background: var(--night-2);
+  display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 5vw, 72px); align-items: center;
+}
+.brows__head { display: flex; flex-direction: column; gap: 32px; align-items: flex-start; }
+.brows__head .price__top { justify-content: flex-start; gap: 16px; }
+.brows__title { font-family: var(--serif); font-weight: 300; font-size: clamp(36px, 4vw, 52px); line-height: 1.05; margin: 22px 0 14px; }
+.brows__title em { color: var(--rose); }
+.brows__list { list-style: none; padding: 0; margin: 0; }
+.brows__list li { display: flex; align-items: baseline; gap: 14px; padding: 22px 0; border-bottom: 1px solid var(--line-light); }
+.brows__list li:first-child { border-top: 1px solid var(--line-light); }
+.brows__name { font-size: 17px; color: rgba(246,240,234,.9); }
+.brows__list i { flex: 1; min-width: 20px; border-bottom: 1px dotted rgba(230,203,189,.35); transform: translateY(-5px); }
+.brows__price { font-family: var(--serif); font-size: clamp(34px, 3.4vw, 44px); line-height: 1; white-space: nowrap; font-variant-numeric: lining-nums; }
+.brows__price small { font-family: var(--sans); font-size: 12px; color: var(--rose); margin-right: 6px; vertical-align: .9em; }
+
 /* ---------- Gallery ---------- */
 .gallery { background: var(--cream); padding: clamp(96px, 12vw, 160px) 0; overflow: hidden; }
 .gallery__pin { display: flex; flex-direction: column; justify-content: center; }
@@ -549,6 +566,7 @@ p { margin: 0; }
   .process__line { display: none; }
 
   .gallery__head { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .brows { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 640px) {
@@ -558,6 +576,7 @@ p { margin: 0; }
   .pillars { grid-template-columns: 1fr; gap: 0; }
   .pillars li { padding: 18px 0; }
   .prices__grid { grid-template-columns: 1fr; }
+  .brows__name { font-size: 15px; }
   .process__steps { grid-template-columns: 1fr; }
   .step { display: grid; grid-template-columns: 64px 1fr; column-gap: 20px; }
   .step__n { width: 56px; height: 56px; font-size: 20px; grid-row: span 2; margin: 0; }

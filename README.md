@@ -22,7 +22,7 @@
 
 ## Sobre
 
-Site institucional do **Studio C Beauty**, especializado em extensão de cílios. A página apresenta as técnicas (Volume Ruby, Brasileiro, Egípcio, Fox, Luxo e Aurora) com fotos por cor de fio, valores, galeria de trabalhos, perguntas frequentes e localização. Todo o agendamento é feito pelo WhatsApp, com mensagem já preenchida.
+Site institucional do **Studio C Beauty**, especializado em extensão de cílios e design de sobrancelhas. A página apresenta as técnicas (Volume Ruby, Brasileiro, Egípcio, Fox, Luxo e Aurora) com fotos por cor de fio, valores (cílios e sobrancelhas), galeria de trabalhos, perguntas frequentes e localização. Todo o agendamento é feito pelo WhatsApp, com mensagem já preenchida.
 
 ### Destaques
 

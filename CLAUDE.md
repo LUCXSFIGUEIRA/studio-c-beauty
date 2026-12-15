@@ -11,6 +11,7 @@ No build step, package manager, linter or tests. Preview by opening `index.html`
 ## Business facts (from the client — don't change without asking)
 
 - Prices are fixed: **R$ 120 application** (any technique), **R$ 70 maintenance**. They appear in the hero meta, `#precos`, and JSON-LD `makesOffer`.
+- Eyebrow services (`.brows` block inside `#precos`, also in JSON-LD): **Design Personalizado R$ 30**, **Design Personalizado + Henna R$ 40**, **Brow Lamination R$ 80**. No brow photos yet (client just finished the course).
 - Address: Rua São João, n° 1021, Centro, Guareí - SP, 18250-013. WhatsApp 5515997333065.
 - Techniques: Brasileiro, Egípcio, Fox, Luxo, Ruby, Aurora. Ruby/Aurora descriptions and FAQ durations are generic copy pending client confirmation. Never invent testimonials.
 
